@@ -4,7 +4,7 @@ This is a collection of ViewHelper created by XIMA MEDIA GmbH. This page serves 
 
 ## Installation
 
-Installation via [Composer](https://getcomposer.org/) and [package source].
+Installation via [Composer](https://getcomposer.org/) and [Packagist.org](https://packagist.org/packages/xima-media/xm-viewhelper).
 
 ## Namespace
 
