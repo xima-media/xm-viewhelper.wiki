@@ -14,7 +14,10 @@ The extension namespace needs to be added to a template before the available Vie
 <html xmlns:xmvh="http://typo3.org/ns/Xima/XmViewhelper/ViewHelpers"
       data-namespace-typo3-fluid="true">
 ```
+## Arrays ViewHelpers
 
-## String ViewHelper
+## Conditions ViewHelpers
+
+## Strings ViewHelpers
 
 [YearAndQuarterViewHelper](/xima-media/xm-viewhelper/wiki/YearAndQuarterViewHelper)
