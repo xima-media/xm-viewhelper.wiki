@@ -4,7 +4,7 @@ Outputs the current year and corresponding quarter as a string.
 
 ## Usage
 
-`{xmvh:string.yearAndQuarter()}`
+`{xmvh:strings.yearAndQuarter()}`
 
 ## Output
 
