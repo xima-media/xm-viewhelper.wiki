@@ -26,3 +26,17 @@ The ViewHelper only requires the path to the default partial1
 Rendered _partial1_ or _partial2_ is returned according to the current application context compared to the provided array of _contexts_.
 
 ## Configuration
+
+_Partial2_ and the array of _contexts_ can be configured by TypoScript.
+
+```
+plugin.tx_xmviewhelper {
+    settings {
+        contentByContext {
+            partial2 = EXT:xm_viewhelper/Resources/Private/Partials/ContentByContext/Partial2.html
+            contexts {
+            }
+        }
+    }
+}
+```
