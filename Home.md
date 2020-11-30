@@ -23,3 +23,5 @@ The extension namespace needs to be added to a template before the available Vie
 [YearAndQuarterViewHelper](/xima-media/xm-viewhelper/wiki/YearAndQuarterViewHelper)
 
 ## Other ViewHelpers
+
+[ContentByContextViewHelper](/xima-media/xm-viewhelper/wiki/ContentByContextViewHelper)
