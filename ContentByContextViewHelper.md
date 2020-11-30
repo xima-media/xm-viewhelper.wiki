@@ -17,6 +17,10 @@ The ViewHelper only requires the path to the default partial1
 
 `{xmvh:contentByContext(partial1: 'EXT:path/to/partial.html')}`
 
+### Full
+
+`{xmvh:contentByContext(partial1: 'EXT:path/to/partial.html', variables: template1.variables, partial2: 'EXT:path/to/partial.html', contexts: {1: 'Production/Standby'})}`
+
 ## Output
 
 
