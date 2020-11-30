@@ -8,7 +8,7 @@ The ViewHelper accepts the following parameters:
 
 * partial1 - the default partial for the default application context
 * variables - an array of template variables
-* partial2 - the partial if the provided context matches
+* partial2 - partial to be rendered if the provided context matches
 * contexts - an array of application contexts
 
 ### Basic Example
