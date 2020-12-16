@@ -6,7 +6,7 @@
 
 ## Usage
 
-`{xmvh:contextMatches()}`
+`{xmvh:arrays.arrayFromDelimiterString(string: '', delimiter: '')}`
 
 ## Output
 
