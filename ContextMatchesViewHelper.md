@@ -6,7 +6,7 @@ Returns true if the given context matches the current Application Context.
 
 ### contexts
 
-An array of contexts like Production/Standby.
+An array of contexts like Production or Production/Standby.
 
 #### Type
 
@@ -38,7 +38,19 @@ plugin.tx_xmviewhelper {
 
 ### Full
 
-`{xmvh:contextMatches(contexts: {0: 'Production/Standby'})}`
+`{xmvh:contextMatches(contexts: {0: 'Production'})}`
 
 ## Output
 
+The ViewHelper generates no output itself but can be used to trigger a certain output.
+
+```
+<f:if condition="{xmvh:contextMatches(contexts: {0: 'Production'})}">
+    <f:then>
+        YES
+    </f:then>
+    <f:else>
+        NO
+    </f:else>
+</f:if>
+```
