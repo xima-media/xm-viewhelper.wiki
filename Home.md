@@ -24,4 +24,4 @@ The extension namespace needs to be added to a template before the available Vie
 
 ## Other ViewHelpers
 
-[ContentByContextViewHelper](/xima-media/xm-viewhelper/wiki/ContentByContextViewHelper)
+[ContextMatches](/xima-media/xm-viewhelper/wiki/ContextMatchesViewHelper)
