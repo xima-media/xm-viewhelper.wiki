@@ -20,6 +20,8 @@ False
 
 ### Basic
 
+`{xmvh:contextMatches()}`
+
 If the contexts are configured using Typoscript:
 
 ```
@@ -33,8 +35,6 @@ plugin.tx_xmviewhelper {
     }
 }
 ```
-
-`{xmvh:contextMatches()}`
 
 ### Full
 
