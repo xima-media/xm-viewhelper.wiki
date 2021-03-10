@@ -20,6 +20,8 @@ The extension namespace needs to be added to a template before the available Vie
 
 ## Structure ViewHelpers
 
+[ArrayFromDelimiterStringViewHelper](/xima-media/xm-viewhelper/wiki/ArrayFromDelimiterStringViewHelper)
+
 ## Condition ViewHelpers
 
 ## Other ViewHelpers
