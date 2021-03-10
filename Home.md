@@ -16,7 +16,7 @@ The extension namespace needs to be added to a template before the available Vie
 ```
 ## String ViewHelpers
 
-[YearAndQuarterViewHelper](/xima-media/xm-viewhelper/wiki/YearAndQuarterViewHelper)
+*[YearAndQuarterViewHelper](/xima-media/xm-viewhelper/wiki/YearAndQuarterViewHelper)
 
 ## Structure ViewHelpers
 
