@@ -16,14 +16,14 @@ The extension namespace needs to be added to a template before the available Vie
 ```
 ## String ViewHelpers
 
-*[YearAndQuarterViewHelper](/xima-media/xm-viewhelper/wiki/YearAndQuarterViewHelper)
+* [YearAndQuarterViewHelper](/xima-media/xm-viewhelper/wiki/YearAndQuarterViewHelper)
 
 ## Structure ViewHelpers
 
-[ArrayFromDelimiterStringViewHelper](/xima-media/xm-viewhelper/wiki/ArrayFromDelimiterStringViewHelper)
+* [ArrayFromDelimiterStringViewHelper](/xima-media/xm-viewhelper/wiki/ArrayFromDelimiterStringViewHelper)
 
 ## Condition ViewHelpers
 
 ## Other ViewHelpers
 
-[ContextMatches](/xima-media/xm-viewhelper/wiki/ContextMatchesViewHelper)
+* [ContextMatches](/xima-media/xm-viewhelper/wiki/ContextMatchesViewHelper)
