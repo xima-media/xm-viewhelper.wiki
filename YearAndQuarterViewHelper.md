@@ -1,10 +1,30 @@
 # YearAndQuarterViewHelper
 
-Outputs the current year and corresponding quarter as a string.
+Outputs the current or given year and corresponding quarter as a string.
+
+## Arguments
+
+### date
+
+Date object.
+
+#### Type
+
+DateTime
+
+#### Required
+
+False 
 
 ## Usage
 
+### Basic
+
 `{xmvh:strings.yearAndQuarter()}`
+
+### Full
+
+`{xmvh:string.yearAndQuarter(date: dateTime)}`
 
 ## Output
 
