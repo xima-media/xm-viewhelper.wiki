@@ -20,7 +20,7 @@ False
 
 ### Basic
 
-`{xmvh:strings.yearAndQuarter()}`
+`{xmvh:string.yearAndQuarter()}`
 
 ### Full
 
