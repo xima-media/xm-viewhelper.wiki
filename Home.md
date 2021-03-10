@@ -22,8 +22,6 @@ The extension namespace needs to be added to a template before the available Vie
 
 * [ArrayFromDelimiterStringViewHelper](/xima-media/xm-viewhelper/wiki/ArrayFromDelimiterStringViewHelper)
 
-## Condition ViewHelpers
-
 ## Other ViewHelpers
 
 * [ContextMatches](/xima-media/xm-viewhelper/wiki/ContextMatchesViewHelper)
